@@ -1,0 +1,1 @@
+Team analysis: 802 regular-season and 432 playoff team-seasons. Regular-season offense r = 0.767, defense r = 0.730. Playoff offense r = 0.505, defense r = 0.580. Among 432 matched qualifiers, regular-season offense vs playoff winning r = 0.335, defense r = 0.321. Rebounding and turnover correlations in the regular season: 0.420, -0.273.

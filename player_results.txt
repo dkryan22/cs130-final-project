@@ -1,0 +1,1 @@
+Player analysis: 10,718 eligible player-seasons. Height–rebounds r = 0.477; height–points r = -0.066. Draft pick–points r = -0.352. Highest mean scoring age among groups with at least 30 rows: 27. Height–observed seasons r = 0.063.

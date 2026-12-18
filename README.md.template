@@ -1,0 +1,22 @@
+# Beyond the Box Score: What Determines Success in Basketball?
+
+A CS130 data investigation into player characteristics and team efficiency.
+
+## Explore the project
+- [Investigative article](article.md)
+- [Player analysis](player_analysis.ipynb)
+- [Team analysis](team_analysis.ipynb)
+- [Research ideas](ideas.md)
+- [Methodology and sources](methodology.md)
+
+## Findings
+PLAYER_RESULTS
+
+TEAM_RESULTS
+
+## Visualizations
+![Height and rebounds](images/height_vs_rebounds.png)
+![Offense and defense](images/correlation_comparison.png)
+
+## Reproduce
+Run `pip install -r requirements.txt` then `python run_project.py` from this folder. The notebooks download the CSVs if missing and generate the graphs and results.
